@@ -21,10 +21,12 @@
   &nbsp;·&nbsp;
   <a href="#health-ai"><b>Health AI work</b></a>
   &nbsp;·&nbsp;
+  <a href="#aura-makeup-ai"><b>Aura Makeup AI</b></a>
+  &nbsp;·&nbsp;
   <a href="#ai-systems-and-apps"><b>Projects</b></a>
 </p>
 
-I'm a joint PhD researcher at **Thapar University** and **The University of Queensland**, working on **Health AI**. I also like taking ideas past the notebook: into retrieval systems, APIs and apps that people can actually use, built mostly with Python, React, Flutter and Swift.
+I'm a joint PhD researcher at **Thapar University** and **The University of Queensland**, working on **Health AI**. I also like taking ideas past the notebook: into retrieval systems, APIs and apps that people can actually use, built mostly with Python, React, Flutter and Swift. I'm also a co-founder of **Aura Makeup AI**.
 
 <img src="assets/pulse.svg" width="100%" alt="">
 
@@ -51,6 +53,12 @@ Deep learning experiments that sort brain MRI scans into **glioma, meningioma, p
 ### Mental Wellness
 
 A research prototype of a locally run agentic chatbot for mental wellness. The repository is private.
+
+<h2 id="aura-makeup-ai">Aura Makeup AI</h2>
+
+**Co-founder** · currently at MVP stage
+
+An AI app that detects your face, reads its shape and features, suggests looks and makeup, and walks you through them with step-by-step tutorials.
 
 <h2 id="ai-systems-and-apps">AI systems and apps</h2>
 
